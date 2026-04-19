@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+/* Đổi màu biểu tượng lịch trong input date */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    /* Filter cho màu #3E3E3A */
+    filter: invert(23%) sepia(10%) saturate(151%) hue-rotate(16deg) brightness(94%) contrast(88%);
+    cursor: pointer; /* Thêm con trỏ chuột để người dùng biết có thể click */
+}
+
+/* (Tùy chọn) Thay đổi độ sáng khi di chuột qua */
+input[type="date"]:hover::-webkit-calendar-picker-indicator {
+    filter: invert(23%) sepia(10%) saturate(151%) hue-rotate(16deg) brightness(105%) contrast(88%);
+}
+input:-internal-autofill-selected,
+textarea:-internal-autofill-selected,
+select:-internal-autofill-selected,
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    appearance: menulist-button;
+    background-image: none !important;
+    background-color: #fdfcf9 !important;
+    color: #1f1f1d !important;
+    border-radius: 0.35rem;
+}
+
+input,
+select,
+textarea {
+    border: 1px solid #dcd6c9;
+    border-radius: 0.35rem;
+    background-color: #fefefe;
+    color: #1f1f1d;
+    padding: 0.65rem 0.85rem;
+    transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #8b8a85;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1f1f1d;
+    box-shadow: 0 0 0 2px rgba(255, 68, 51, 0.2);
+    background-color: #ffffff;
+}
+
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background-color: #f5f4f0;
+    color: #a1a09a;
+    cursor: not-allowed;
+}
+
+.bg-black {
+    background-color: #000000;
+}

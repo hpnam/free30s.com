@@ -1,0 +1,45 @@
+# Query: font-semibold text-xl text-gray-800 leading-tight
+# Flags: CaseSensitive
+# ContextLines: 1
+
+8 results - 8 files
+
+resources/views/admin/booster-services/create.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Create Booster Service') }}
+
+resources/views/admin/booster-services/edit.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Edit Booster Service') }}: {{ $boosterService->name }}
+
+resources/views/admin/booster-services/index.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Booster Services Management') }}
+
+resources/views/api/index.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('API Tokens') }}
+
+resources/views/profile/show.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Profile') }}
+
+resources/views/wallet/deposit.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Deposit Funds') }}
+
+resources/views/wallet/transactions.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Transactions History') }}
+
+resources/views/wallet/withdraw.blade.php:
+  2      <x-slot name="header">
+  3:         <h2 class="font-semibold text-xl text-gray-900 leading-tight">
+  4              {{ __('Withdraw Funds') }}
